@@ -1,4 +1,4 @@
-# Tally Bill Entry
+# Bill-to-Tally
 
 Turns a photo or PDF of a printed GST bill into a purchase or sales voucher in TallyPrime. A person checks every bill before it is sent.
 

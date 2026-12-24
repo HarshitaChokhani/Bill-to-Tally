@@ -1,0 +1,16 @@
+# API key and business data: never commit these
+config.json
+memory.json
+sent.json
+last_sent.xml
+log.csv
+*.tmp
+
+# Bills and backups
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.zip
+
+__pycache__/

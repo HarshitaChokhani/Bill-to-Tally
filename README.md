@@ -50,5 +50,3 @@ Bill pages are sent to the AI provider you choose. Check its data terms, especia
 - One GST rate per bill when creating stock items.
 - Party ledgers must already exist in Tally.
 - Early version: used on very few real bills, with no accuracy figures yet.
-
-Built with AI assistance.
